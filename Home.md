@@ -43,9 +43,9 @@
 
 ## Wiki Link
 
+- [🏠 Home](Home)
 - [🧭 개요](Overview)
 - [🏗️ 아키텍처](Architecture)
+- [📱 PWA 기능](PWA-Features)
 - [📝 Post 시스템](Post-System)
 - [💬 Chat 시스템](Chat-System)
-- [🔐 인증 시스템](Auth-System)
-- [🔔 Push 알림 시스템](Notification-System)
