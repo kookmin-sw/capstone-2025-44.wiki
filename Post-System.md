@@ -163,6 +163,6 @@ export const ActivityBox = ({ data, editMode = false }: ActivityBoxType) => {
 
 - 📋 **게시글 목록**: 검색, 필터링, 무한 스크롤  
 - 📝 **게시글 상세**: 역할 기반 액션  
-- 🔌 **Post API 연동**: CRUD 및 기타 기능  
+- 🔌 **Post API 연동**  
 - 🔔 **FCM 알림 기능**  
 - 💡 **공통 UI 컴포넌트**: ActivityBox, BottomFixed 등
