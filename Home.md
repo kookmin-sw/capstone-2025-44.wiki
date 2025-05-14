@@ -1,4 +1,4 @@
-# 📄 타임페이 앱 개요
+# 📄 타임페이
 
 **타임페이**는 동네 기반의 도움 교환 서비스를 위한 프로그레시브 애플리케이션입니다.  
 사용자는 도움 요청 게시글을 작성하고, 다른 사람의 요청에 지원하며, 실시간 채팅을 통해 소통하고, 시간 기반의 가상 화폐를 통해 거래를 완료할 수 있습니다.  
@@ -29,23 +29,6 @@
 
 ---
 
-## 🛠️ 기술 스택
-
-| 범주             | 기술 스택                                   |
-|------------------|---------------------------------------------|
-| **프론트엔드**   | React, TypeScript                           |
-| **라우팅**       | React Router DOM                            |
-| **스타일링**     | Styled Components                           |
-| **상태 관리**    | Recoil, React Query                         |
-| **API 통신**     | Axios, StompJS (WebSocket)                  |
-| **인증**         | OAuth (Google, Kakao)                       |
-| **PWA**          | Service Worker, Web Manifest                |
-| **푸시 알림**    | Firebase Cloud Messaging                    |
-| **UI 컴포넌트**  | Swiper, Framer Motion                       |
-| **개발 도구**    | CRACO, ESLint, Prettier                     |
-
----
-
 ## 🔄 사용자 흐름
 
 1. Google 또는 Kakao를 통해 로그인
@@ -58,30 +41,9 @@
 
 ---
 
-## 📁 디렉토리 구조
+## Wiki Link
 
-```plaintext
-src/
-├── assets/          // 아이콘 등의 정적 자산
-├── components/      // 재사용 가능한 UI 컴포넌트
-│   ├── common/      // 공통 컴포넌트
-│   ├── input/       // 입력 관련 컴포넌트
-│   └── modal/       // 모달 및 바텀 시트 컴포넌트
-├── pages/           // 페이지 컴포넌트
-├── routes/          // 라우팅 설정
-├── services/        // API 통신 및 서비스 로직
-├── states/          // 상태 관리 (Recoil 등)
-├── utils/           // 유틸리티 함수
-└── index.tsx        // 앱 진입점
-```
-
----
-
-## 🔗 관련 소스 파일
-
-- [.eslintrc.cjs](https://github.com/kookmin-sw/capstone-2025-44/blob/master/frontEnd/.eslintrc.cjs)
-- [craco.config.js](https://github.com/kookmin-sw/capstone-2025-44/blob/master/frontEnd/craco.config.js)
-- [package.json](https://github.com/kookmin-sw/capstone-2025-44/blob/master/frontEnd/package.json)
-- [public/manifest.json](https://github.com/kookmin-sw/capstone-2025-44/blob/master/frontEnd/public/manifest.json)
-- [src/pages/login/index.tsx](https://github.com/kookmin-sw/capstone-2025-44/blob/master/frontEnd/src/pages/login/index.tsx)
-- [src/routes/index.tsx](https://github.com/kookmin-sw/capstone-2025-44/blob/master/frontEnd/src/routes/index.tsx)
+- [🧭 개요](Overview)
+- [🏗️ 아키텍처](Architecture)
+- [📝 Post 시스템](Post-System)
+- [💬 Chat 시스템](Chat-System)
