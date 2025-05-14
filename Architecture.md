@@ -4,7 +4,7 @@
 
 ---
 
-## 관련 소스 파일
+## Relevant Source Files
 - `public/.well-known/assetlinks.json`
 - `src/api/axios-instance.tsx`
 - `src/api/bank-api.tsx`
