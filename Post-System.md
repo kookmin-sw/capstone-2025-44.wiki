@@ -8,10 +8,10 @@
 
 Post 시스템은 다음 네 가지 주요 컴포넌트로 구성됩니다:
 
-- Shared UI Components  
-- APIs and Services  
-- Post List Components  
-- Post Detail Components  
+- Post Listing  
+- Post Details
+- Post Creation Flow  
+- Applicant Management
 
 ---
 
