@@ -31,4 +31,3 @@
 
 - [`src/pages/login/index.tsx`](https://github.com/kookmin-sw/capstone-2025-44/blob/master/frontEnd/src/pages/login/index.tsx)
 - [`public/manifest.json`](https://github.com/kookmin-sw/capstone-2025-44/blob/master/frontEnd/public/manifest.json)
-- [`src/pages/home/index.tsx`](https://github.com/kookmin-sw/capstone-2025-44/blob/master/frontEnd/src/pages/home/index.tsx)
