@@ -60,26 +60,27 @@
 
 ## 📁 디렉토리 구조
 
+```plaintext
 src/
-├── assets/ # 아이콘 등의 정적 자산
-├── components/ # 재사용 가능한 UI 컴포넌트
-│ ├── common/ # 공통 컴포넌트
-│ ├── input/ # 입력 관련 컴포넌트
-│ └── modal/ # 모달 및 바텀 시트 컴포넌트
-├── pages/ # 페이지 컴포넌트
-├── routes/ # 라우팅 설정
-├── services/ # API 통신 및 서비스 로직
-├── states/ # 상태 관리 (Recoil 등)
-├── utils/ # 유틸리티 함수
-└── index.tsx # 앱 진입점
+├── assets/          // 아이콘 등의 정적 자산
+├── components/      // 재사용 가능한 UI 컴포넌트
+│   ├── common/      // 공통 컴포넌트
+│   ├── input/       // 입력 관련 컴포넌트
+│   └── modal/       // 모달 및 바텀 시트 컴포넌트
+├── pages/           // 페이지 컴포넌트
+├── routes/          // 라우팅 설정
+├── services/        // API 통신 및 서비스 로직
+├── states/          // 상태 관리 (Recoil 등)
+├── utils/           // 유틸리티 함수
+└── index.tsx        // 앱 진입점
 
 ---
 
 ## 🔗 관련 소스 파일
 
-- [.eslintrc.cjs](https://github.com/kookmin-sw/capstone-2025-44/blob/main/.eslintrc.cjs)
-- [craco.config.js](https://github.com/kookmin-sw/capstone-2025-44/blob/main/craco.config.js)
-- [package.json](https://github.com/kookmin-sw/capstone-2025-44/blob/main/package.json)
-- [public/manifest.json](https://github.com/kookmin-sw/capstone-2025-44/blob/main/public/manifest.json)
-- [src/pages/login/index.tsx](https://github.com/kookmin-sw/capstone-2025-44/blob/main/src/pages/login/index.tsx)
-- [src/routes/index.tsx](https://github.com/kookmin-sw/capstone-2025-44/blob/main/src/routes/index.tsx)
+- [.eslintrc.cjs](https://github.com/kookmin-sw/capstone-2025-44/blob/frontEnd/.eslintrc.cjs)
+- [craco.config.js](https://github.com/kookmin-sw/capstone-2025-44/blob/frontEnd/craco.config.js)
+- [package.json](https://github.com/kookmin-sw/capstone-2025-44/blob/master/frontEnd/package.json)
+- [public/manifest.json](https://github.com/kookmin-sw/capstone-2025-44/blob/frontEnd/public/manifest.json)
+- [src/pages/login/index.tsx](https://github.com/kookmin-sw/capstone-2025-44/blob/frontEnd/src/pages/login/index.tsx)
+- [src/routes/index.tsx](https://github.com/kookmin-sw/capstone-2025-44/blob/frontEnd/src/routes/index.tsx)
