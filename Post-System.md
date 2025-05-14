@@ -4,6 +4,25 @@
 
 ---
 
+## Relevant Source Files
+- [src/api/post-api.tsx](https://github.com/kookmin-sw/capstone-2025-44/blob/master/frontEnd/src/api/post-api.tsx)
+- [src/api/types/post-type.ts](https://github.com/kookmin-sw/capstone-2025-44/blob/master/frontEnd/src/api/types/post-type.ts)
+- [src/components/common/activity-box.tsx](https://github.com/kookmin-sw/capstone-2025-44/blob/master/frontEnd/src/components/common/activity-box.tsx)
+- [src/components/common/bottom-fixed.tsx](https://github.com/kookmin-sw/capstone-2025-44/blob/master/frontEnd/src/components/common/bottom-fixed.tsx)
+- [src/components/common/button.tsx](https://github.com/kookmin-sw/capstone-2025-44/blob/master/frontEnd/src/components/common/button.tsx)
+- [src/components/post/post-category.tsx](https://github.com/kookmin-sw/capstone-2025-44/blob/master/frontEnd/src/components/post/post-category.tsx)
+- [src/components/post/type.ts](https://github.com/kookmin-sw/capstone-2025-44/blob/master/frontEnd/src/components/post/type.ts)
+- [src/hooks/queries/useDeletePost.ts](https://github.com/kookmin-sw/capstone-2025-44/blob/master/frontEnd/src/hooks/queries/useDeletePost.ts)
+- [src/hooks/queries/useGetPostList.tsx](https://github.com/kookmin-sw/capstone-2025-44/blob/master/frontEnd/src/hooks/queries/useGetPostList.tsx)
+- [src/lib/firebase.ts](https://github.com/kookmin-sw/capstone-2025-44/blob/master/frontEnd/src/lib/firebase.ts)
+- [src/lib/messaging.ts](https://github.com/kookmin-sw/capstone-2025-44/blob/master/frontEnd/src/lib/messaging.ts)
+- [src/pages/post/post-detail.tsx](https://github.com/kookmin-sw/capstone-2025-44/blob/master/frontEnd/src/pages/post/post-detail.tsx)
+- [src/pages/post/post-list.tsx](https://github.com/kookmin-sw/capstone-2025-44/blob/master/frontEnd/src/pages/post/post-list.tsx)
+- [src/react-app-env.d.ts](https://github.com/kookmin-sw/capstone-2025-44/blob/master/frontEnd/src/react-app-env.d.ts)
+- [src/utils/type-id-interaction-string.ts](https://github.com/kookmin-sw/capstone-2025-44/blob/master/frontEnd/src/utils/type-id-interaction-string.ts)
+
+---
+
 ## 1. 시스템 개요
 
 Post 시스템은 다음 네 가지 주요 컴포넌트로 구성됩니다:
