@@ -25,17 +25,22 @@
 
 ```plaintext
 src/
-├── assets/          // 아이콘 등의 정적 자산
-├── components/      // 재사용 가능한 UI 컴포넌트
-│   ├── common/      // 공통 컴포넌트
-│   ├── input/       // 입력 관련 컴포넌트
-│   └── modal/       // 모달 및 바텀 시트 컴포넌트
-├── pages/           // 페이지 컴포넌트
-├── routes/          // 라우팅 설정
-├── services/        // API 통신 및 서비스 로직
-├── states/          // 상태 관리 (Recoil 등)
-├── utils/           // 유틸리티 함수
-└── index.tsx        // 앱 진입점
+├── assets/       # 아이콘 등의 정적 에셋
+├── components/   # 재사용 가능한 UI 컴포넌트
+│   ├── common/   # 공통 UI 요소
+│   ├── layout/   # 레이아웃 컴포넌트
+│   └── login/    # 인증 관련 컴포넌트
+├── lib/          # 유틸리티 라이브러리
+├── pages/        # 애플리케이션 페이지
+│   ├── chat/     # 채팅 시스템 페이지
+│   ├── login/    # 로그인 관련 페이지
+│   ├── mypage/   # 마이페이지 및 사용자 정보 페이지
+│   ├── post/     # 게시글 시스템 페이지
+│   └── posting/  # 게시글 작성 플로우
+├── routes/       # 애플리케이션 라우팅 설정
+├── style/        # 전역 스타일 정의
+└── utils/        # 유틸리티 함수 모음
+
 ```
 
 ---
