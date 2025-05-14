@@ -79,9 +79,9 @@ src/
 
 ## 🔗 관련 소스 파일
 
-- [.eslintrc.cjs](https://github.com/kookmin-sw/capstone-2025-44/blob/frontEnd/.eslintrc.cjs)
-- [craco.config.js](https://github.com/kookmin-sw/capstone-2025-44/blob/frontEnd/craco.config.js)
+- [.eslintrc.cjs](https://github.com/kookmin-sw/capstone-2025-44/blob/master/frontEnd/.eslintrc.cjs)
+- [craco.config.js](https://github.com/kookmin-sw/capstone-2025-44/blob/master/frontEnd/craco.config.js)
 - [package.json](https://github.com/kookmin-sw/capstone-2025-44/blob/master/frontEnd/package.json)
-- [public/manifest.json](https://github.com/kookmin-sw/capstone-2025-44/blob/frontEnd/public/manifest.json)
-- [src/pages/login/index.tsx](https://github.com/kookmin-sw/capstone-2025-44/blob/frontEnd/src/pages/login/index.tsx)
-- [src/routes/index.tsx](https://github.com/kookmin-sw/capstone-2025-44/blob/frontEnd/src/routes/index.tsx)
+- [public/manifest.json](https://github.com/kookmin-sw/capstone-2025-44/blob/master/frontEnd/public/manifest.json)
+- [src/pages/login/index.tsx](https://github.com/kookmin-sw/capstone-2025-44/blob/master/frontEnd/src/pages/login/index.tsx)
+- [src/routes/index.tsx](https://github.com/kookmin-sw/capstone-2025-44/blob/master/frontEnd/src/routes/index.tsx)
