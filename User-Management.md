@@ -260,8 +260,6 @@ dealCount: number
 * **게시글 시스템**: 사용자 프로필 기반 게시글 접근/지원
 * **채팅 시스템**: 채팅방에서 사용자 프로필 노출
 
-### 구성도: 사용자 관리 통합
-
 #### 관련 소스
 
 * src/api/profile-api.tsx(https://github.com/kookmin-sw/capstone-2025-44/tree/master/frontEnd/
