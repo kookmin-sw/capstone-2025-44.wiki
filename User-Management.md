@@ -234,9 +234,9 @@ dealCount: number
 
 #### 관련 소스
 
-* src/components/mypage/mypage-list-profile.tsx(https://github.com/kookmin-sw/capstone-2025-44/tree/master/frontEnd/ (58–93, 123–137)
-* src/pages/terms/user-terms.tsx(https://github.com/kookmin-sw/capstone-2025-44/tree/master/frontEnd/
-* src/pages/terms/privacy-policy.tsx(https://github.com/kookmin-sw/capstone-2025-44/tree/master/frontEnd/
+* [src/components/mypage/mypage-list-profile.tsx](https://github.com/kookmin-sw/capstone-2025-44/tree/master/frontEnd/src/components/mypage/mypage-list-profile.tsx) (58–93, 123–137)
+* [src/pages/terms/user-terms.tsx](https://github.com/kookmin-sw/capstone-2025-44/tree/master/frontEnd/src/pages/terms/user-terms.tsx)
+* [src/pages/terms/privacy-policy.tsx](https://github.com/kookmin-sw/capstone-2025-44/tree/master/frontEnd/src/pages/terms/privacy-policy.tsx)
 
 ### 4.4 프로필 수정
 
@@ -250,7 +250,7 @@ dealCount: number
 
 #### 관련 소스
 
-* src/components/mypage/mypage-list-profile.tsx(https://github.com/kookmin-sw/capstone-2025-44/tree/master/frontEnd/ (44, 117–122)
+* [src/components/mypage/mypage-list-profile.tsx](https://github.com/kookmin-sw/capstone-2025-44/tree/master/frontEnd/src/components/mypage/mypage-list-profile.tsx) (44, 117–122)
 
 ## 5. 시스템 통합
 
@@ -262,9 +262,9 @@ dealCount: number
 
 #### 관련 소스
 
-* src/api/profile-api.tsx(https://github.com/kookmin-sw/capstone-2025-44/tree/master/frontEnd/
-* src/hooks/queries/useSignIn.tsx(https://github.com/kookmin-sw/capstone-2025-44/tree/master/frontEnd/
-* src/components/layout/profile-layout.tsx(https://github.com/kookmin-sw/capstone-2025-44/tree/master/frontEnd/
+* [src/api/profile-api.tsx](https://github.com/kookmin-sw/capstone-2025-44/tree/master/frontEnd/src/api/profile-api.tsx)
+* [src/hooks/queries/useSignIn.tsx](https://github.com/kookmin-sw/capstone-2025-44/tree/master/frontEnd/src/hooks/queries/useSignIn.tsx)
+* [src/components/layout/profile-layout.tsx](https://github.com/kookmin-sw/capstone-2025-44/tree/master/frontEnd/src/components/layout/profile-layout.tsx)
 
 ## 6. 이용약관 및 개인정보처리방침
 
@@ -272,5 +272,5 @@ dealCount: number
 
 #### 관련 소스
 
-* src/pages/terms/user-terms.tsx(https://github.com/kookmin-sw/capstone-2025-44/tree/master/frontEnd/
-* src/pages/terms/privacy-policy.tsx(https://github.com/kookmin-sw/capstone-2025-44/tree/master/frontEnd/
+* [src/pages/terms/user-terms.tsx](https://github.com/kookmin-sw/capstone-2025-44/tree/master/frontEnd/src/pages/terms/user-terms.tsx)
+* [src/pages/terms/privacy-policy.tsx](https://github.com/kookmin-sw/capstone-2025-44/tree/master/frontEnd/src/pages/terms/privacy-policy.tsx)
