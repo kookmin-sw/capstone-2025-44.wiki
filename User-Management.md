@@ -1,6 +1,6 @@
-# 사용자 관리 시스템
+# 👤 사용자 관리 시스템
 
-## 관련 소스 파일
+## Relevant Resource Files
 
 [src/api/profile-api.tsx](https://github.com/kookmin-sw/capstone-2025-44/tree/master/frontEnd/src/api/profile-api.tsx)
 
@@ -47,7 +47,7 @@
 * **인증 컴포넌트**
 * **공통 컴포넌트**
 
-### 구성도
+### 구성
 
 * GoogleButton
 * KakaoButton
