@@ -1,6 +1,6 @@
 ## 📦 공통 컴포넌트 문서
 
-### Relevant Resources
+### Relevant Source Files
 
 1. [src/assets/images/chat-list-empty.svg](https://github.com/kookmin-sw/capstone-2025-44/tree/master/frontEnd/src/assets/images/chat-list-empty.svg)  
 2. [src/components/common/Input-box.tsx](https://github.com/kookmin-sw/capstone-2025-44/tree/master/frontEnd/src/components/common/Input-box.tsx)  
