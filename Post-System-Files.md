@@ -1,14 +1,14 @@
 # 📄 Resource Files
 
-- [`posting1.tsx`](https://github.com/kookmin-sw/capstone-2025-44/blob/master/frontEnd/src/posting1.tsx)
-- [`posting2.tsx`](https://github.com/kookmin-sw/capstone-2025-44/blob/master/frontEnd/src/posting2.tsx)
-- [`posting3.tsx`](https://github.com/kookmin-sw/capstone-2025-44/blob/master/frontEnd/src/posting3.tsx)
-- [`posting4.tsx`](https://github.com/kookmin-sw/capstone-2025-44/blob/master/frontEnd/src/posting4.tsx)
-- [`posting5.tsx`](https://github.com/kookmin-sw/capstone-2025-44/blob/master/frontEnd/src/posting5.tsx)
-- [`posting6.tsx`](https://github.com/kookmin-sw/capstone-2025-44/blob/master/frontEnd/src/posting6.tsx)
-- [`posting7.tsx`](https://github.com/kookmin-sw/capstone-2025-44/blob/master/frontEnd/src/posting7.tsx)
-- [`posting8.tsx`](https://github.com/kookmin-sw/capstone-2025-44/blob/master/frontEnd/src/posting8.tsx)
-- [`posting9.tsx`](https://github.com/kookmin-sw/capstone-2025-44/blob/master/frontEnd/src/posting9.tsx)
+- [`posting1.tsx`](https://github.com/kookmin-sw/capstone-2025-44/tree/master/frontEnd/src/pages/posting/posting1.tsx)
+- [`posting2.tsx`](https://github.com/kookmin-sw/capstone-2025-44/tree/master/frontEnd/src/pages/posting/posting2.tsx)
+- [`posting3.tsx`](https://github.com/kookmin-sw/capstone-2025-44/tree/master/frontEnd/src/pages/posting/posting3.tsx)
+- [`posting4.tsx`](https://github.com/kookmin-sw/capstone-2025-44/tree/master/frontEnd/src/pages/posting/posting4.tsx)
+- [`posting5.tsx`](https://github.com/kookmin-sw/capstone-2025-44/tree/master/frontEnd/src/pages/posting/posting5.tsx)
+- [`posting6.tsx`](https://github.com/kookmin-sw/capstone-2025-44/tree/master/frontEnd/src/pages/posting/posting6.tsx)
+- [`posting7.tsx`](https://github.com/kookmin-sw/capstone-2025-44/tree/master/frontEnd/src/pages/posting/posting7.tsx)
+- [`posting8.tsx`](https://github.com/kookmin-sw/capstone-2025-44/tree/master/frontEnd/src/pages/posting/posting8.tsx)
+- [`posting9.tsx`](https://github.com/kookmin-sw/capstone-2025-44/tree/master/frontEnd/src/pages/posting/posting9.tsx)
 
 ---
 
