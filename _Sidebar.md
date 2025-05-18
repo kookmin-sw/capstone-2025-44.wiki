@@ -12,5 +12,6 @@
 - [⚙️ 공통 컴포넌트](Common-Components)
   - [🧾 Input 컴포넌트](Common-Components-Input)
   - [🧾 Bottom-Fixed UI 컴포넌트](Common-Components-Bottom-Fixed)
+- [👤 앱 실행 방법](App-Build)
   
 
