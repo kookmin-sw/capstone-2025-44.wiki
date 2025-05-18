@@ -5,7 +5,7 @@
 - [📱 PWA 기능](PWA-Features)
 - [📝 Post 시스템](Post-System)
   - [🧾 신청자 관리](Post-System-Applicant-Management)
-  - [🧾 포스팅 페이지](Post-System-Files)
+  - [📁 포스팅 페이지](Post-System-Files)
 - [💬 Chat 시스템](Chat-System)
 - [💬 공지사항 시스템](Notice-System)
 - [👤 사용자 관리](User-Management)
