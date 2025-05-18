@@ -105,7 +105,7 @@ React Router를 사용하여 페이지 간 탐색을 구성하며, 인증 여부
 
 ## 5. UI 스타일링 시스템
 
-EUM-Frontend는 Styled Components를 기반으로 한 커스텀 스타일링 시스템을 사용하여 일관된 디자인을 제공합니다.
+Timepay는 Styled Components를 기반으로 한 커스텀 스타일링 시스템을 사용하여 일관된 디자인을 제공합니다.
 
 ### 🎨 주요 구성 요소
 - **color-theme.ts**: 프로젝트 전체에서 사용하는 색상 테마 정의 (primary, secondary 등), 색상 접근성 및 다크 모드 대응 고려
